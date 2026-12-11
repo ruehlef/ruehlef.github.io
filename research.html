@@ -74,6 +74,28 @@
 			<table class="newstable">
 			<tr>
 			<td colspan="2">
+			<div class="newstitle">Numerical neural network field theory from Schwinger–Dyson identities</div>
+			<div style="font-size:14px;"><a href="https://arxiv.org/pdf/2612.13464" target="_blank">[arxiv:2612.13464]</a></div>
+			</td>
+			</tr>
+			<tr class="newsrow">
+			<td><div class="newsimg"><p><img src="./img/news/2612.13464-1.png" alt="Masses" width=240 /></p><p><img src="./img/news/2612.13464-2.png" alt="CKM Matrix" width=240 /></p></div>
+			<p class="newsparagraph">
+				Most work in neural network field theory (NNFT) is analytic: one fixes an architecture and a parameter distribution and computes the correlators in the Gaussian-process limit or perturbatively in the inverse width. Here, we go the other way: we start from an interacting action at finite coupling and numerically construct a distribution of network parameters whose correlators are those of the action. The obvious approach, running Hamiltonian Monte Carlo on the network parameters with the action as the potential, samples the wrong distribution, since it misses the volume factor from pulling back the field-space measure to parameter space. What is worse, this pullback is singular whenever the network has more parameters than the field has degrees of freedom, as is the case for any expressive network. Normalizing flows avoid this problem, but they require invertible maps. Instead, we impose the Schwinger-Dyson identities (SDIs) of the theory in field space: a generator network maps Gaussian noise to network parameters, and an adversarial critic network searches for the combination of SDIs that the ensemble violates most (see first Figure). Training needs neither the density of the ensemble nor the pullback metric, so neither the architecture nor the generator needs to be invertible, and the generator can be an ordinary MLP. Lattice field theory is the special case in which both the field shifts that define the SDIs and the functions the network can represent are localized on lattice sites.<br/>
+				Or methods is self-diagnosing in the sense that a large violation of the SDIs proves that the ensemble is wrong, while a small violation does not prove it right. For scalar \(\phi^4\) theory in 2D, we reproduce Monte Carlo at the percent level in a small box, also near the critical point (see second Figure).
+			</p>
+			</td>
+			</tr>
+			</table>
+			<p class="readMore">more...</p>
+		</div><hr/>
+		<!--###################################################################################################################################################################################################-->
+
+		<!--###################################################################################################################################################################################################-->
+        <div class="newsdiv">
+			<table class="newstable">
+			<tr>
+			<td colspan="2">
 			<div class="newstitle">A Top-Down Approach to Quark and Lepton Masses in Heterotic String Theory</div>
 			<div style="font-size:14px;"><a href="https://arxiv.org/abs/2612.12480" target="_blank">[arxiv:2612.12480]</a></div>
 			</td>
