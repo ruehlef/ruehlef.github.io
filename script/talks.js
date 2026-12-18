@@ -1,6 +1,22 @@
 const talksData = [
   {
     "year": 2026,
+    "venue": "String Data 2026, Ulsan, South Korea",
+    "title": "A top-down approach to Quark and Lepton Masses in Heterotic String Theory",
+    "category": "string",
+    "lat": 35.546,
+    "lng": 129.2624
+  },
+  {
+    "year": 2026,
+    "venue": "Oxford Theory Seminar, Oxford, UK",
+    "title": "Searching for Special Lagrangian Cycles in Calabi–Yau Manifolds",
+    "category": "string",
+    "lat": 51.752,
+    "lng": -1.2577
+  },
+  {
+    "year": 2026,
     "venue": "University of Winnipeg, Canada",
     "title": "Warped Numerical Calabi-Yau Metrics",
     "category": "string",
