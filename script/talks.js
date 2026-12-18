@@ -34,7 +34,7 @@ const talksData = [
   {
     "year": 2026,
     "venue": "AI and Mathematics, KIAS, Korea",
-    "title": "ML explorations in low-dimensional topology",
+    "title": "Searching for Special Lagrangian cycles in Calabi-Yau Manifolds",
     "category": "math",
     "lat": 37.5922,
     "lng": 126.9793
@@ -66,7 +66,7 @@ const talksData = [
   {
     "year": 2026,
     "venue": "String Phenomenology 2026, Sorbonne, France",
-    "title": "Kaleidoscopes and Waves on Calabi\u2013Yau Moduli Spaces",
+    "title": "Kaleidoscopes, Waves, and the Prepotential",
     "category": "string",
     "lat": 48.8512,
     "lng": 2.3466
